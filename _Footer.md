@@ -1,1 +1,1 @@
-The CommandOS Wiki is Made on [Github](https://github.com) and the Wiki is Mostly made by Noahscratch493.
+The CommandOS Wiki is Made on [Github](https://github.com) and the Wiki is Mostly made by [Noahscratch493](https://bio.link/noahscratch493).
