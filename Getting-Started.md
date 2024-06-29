@@ -1,11 +1,11 @@
 ## [CommandOS Wiki](https://github.com/Noahscratch493/CommandOS/wiki)
-![](articlethumbnaillink)
+
 
 ### Getting Started
 
 #### Overview
 
-CommandOS is a lightweight command-line operating system script designed for simplicity and basic computing tasks. The entire CommandOS repository, including documentation and script files, occupies approximately 1.32 KB or more.
+CommandOS is a lightweight command-line operating system script designed for simplicity and basic computing tasks. The entire CommandOS repository, including Wiki Files and script files, occupies approximately 1.32 KB or more.
 
 #### Installation
 
