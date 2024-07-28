@@ -23,4 +23,4 @@ CommandOS is a lightweight command-line operating system script designed for sim
 5. **Updating CommandOS**:
    - To update CommandOS Using "CommandOS Updater", Go to the Menu and Choose Option "1. System Info" and then choose "1. Check for Updates". Then Download the Latest Release.
 
-This guide provides an introduction to CommandOS, its lightweight nature, installation process, and basic usage instructions. 
+This guide provides an introduction to CommandOS, installation process, and basic usage instructions.
