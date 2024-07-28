@@ -1,4 +1,4 @@
 # Newest Article:
 
 
-### [Getting Started](https://github.com/Noahscratch493/CommandOS/wiki/Getting-Started)
+### [CommandOS Apps](https://github.com/Noahscratch493/CommandOS/wiki/CommandOSApps)
