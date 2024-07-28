@@ -21,6 +21,6 @@ CommandOS is a lightweight command-line operating system script designed for sim
    - Use the numbered options presented in the interface to navigate through different functionalities, such as system information, calculator, clock, calendar, and antivirus.
 
 5. **Updating CommandOS**:
-   - Choose Option "1. System Info" and then choose "1. Check for Updates". Then Download the Latest Release.
+   - To update CommandOS Using "CommandOS Updater", Go to the Menu and Choose Option "1. System Info" and then choose "1. Check for Updates". Then Download the Latest Release.
 
 This guide provides an introduction to CommandOS, its lightweight nature, installation process, and basic usage instructions. 
