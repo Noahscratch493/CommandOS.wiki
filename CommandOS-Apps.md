@@ -1,6 +1,6 @@
 ## [CommandOS Wiki](https://github.com/Noahscratch493/CommandOS/wiki)
 
-![](https://raw.githubusercontent.com/Noahscratch493/CommandOS/main/Wiki%20Files/images/WhatIsOSthumbnail.png)
+![](https://raw.githubusercontent.com/Noahscratch493/CommandOS/main/Wiki%20Files/images/CommandOSwikiAppsIcon.png)
 
 CommandOS has Apps on all Versions. Here is all of them.
 
