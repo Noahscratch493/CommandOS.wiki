@@ -14,8 +14,7 @@ CommandOS is a lightweight command-line operating system script designed for sim
    - Save the repository files to a directory of your choice on your local machine.
 
 2. **Running CommandOS**:
-   - If you downloaded the Whole Repository, Extract the ZIP File.
-   - Run "CommandOS.bat" By Double Clicking on it
+   - Run the Batch file (.bat) that you downloaded By Double Clicking on it. Make Sure it has "CommandOS" in the file name.
 
 3. **Navigation**:
    - Use the numbered options presented in the interface to navigate through different functionalities, such as system information, calculator, clock, calendar, and antivirus.
