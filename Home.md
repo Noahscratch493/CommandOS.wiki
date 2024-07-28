@@ -10,3 +10,8 @@
 ### [What is CommandOS?](https://github.com/Noahscratch493/CommandOS/wiki/What-is-CommandOS%3F)
 #
 ### [Getting Started](https://github.com/Noahscratch493/CommandOS/wiki/Getting-Started)
+
+#
+
+# CommandOS Updates
+28/07/24: CommandOS Pro Max has Made the Songs and Weather Features Work! [Try Now!](https://github.com/Noahscratch493/CommandOSPro/blob/main/CommandOSProMax.bat)
