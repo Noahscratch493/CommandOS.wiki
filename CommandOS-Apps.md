@@ -13,7 +13,7 @@ CommandOS has Apps on all Versions. Here is all of them.
 <p>CommandOS Updater (Found in System Info)</p>
 <p>Exit</p>
 
-### CommandOS Pro (7) Apps
+### CommandOS Pro (8) Apps
 
 System Info
 <p>Calculator (Addition, Subtraction, Multiplication, Division)</p>
