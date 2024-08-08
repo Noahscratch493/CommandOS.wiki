@@ -5,13 +5,13 @@
 
 #### Overview
 
-CommandOS is a lightweight command-line operating system script designed for simplicity and basic computing tasks. The entire CommandOS repository, including Wiki Files and script files, occupies approximately 1.32 KB or more for Pro Editions.
+CommandOS is a lightweight command-line operating system script designed for simplicity and basic computing tasks.
 
 #### Installation
 
 1. **Download and Run**:
-   - Visit the [CommandOS GitHub repository](https://github.com/Noahscratch493/CommandOS) to download the latest release.
-   - Save the repository files to a directory of your choice on your local machine.
+   - Visit the [CommandOS GitHub repository](https://github.com/Noahscratch493/CommandOS) to download the latest release Or Download CommandOS Pro Editions from [here](https://github.com/Noahscratch493/CommandOSPro).   
+- Save the repository files to a directory of your choice on your local machine.
 
 2. **Running CommandOS**:
    - Run the Batch file (.bat) that you downloaded By Double Clicking on it. Make Sure it has "CommandOS" in the file name.
