@@ -32,10 +32,10 @@ System Info
 <p>Calculator (Addition, Subtraction, Multiplication, Division)</p>
 <p>Clock</p>
 <p>Calendar</p>
-Songs
+<p>Songs</p>
 <p>Antivirus (Simulation)</p>
 <p>Text-based Game (Enhanced)</p>
 <p>Notes (Viewing and adding notes)</p>
-Weather
+<p>Weather</p>
 <p>CommandOS Updater (Found in System Info)</p>
 <p>Exit</p>
